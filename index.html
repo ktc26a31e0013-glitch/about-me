@@ -1,41 +1,48 @@
 <!DOCTYPE html>
 <html lang="ja">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>自己紹介</title>
-		<!-- reset.css ress -->
-		<link rel="stylesheet" href="https://unpkg.com/ress/dist/ress.min.css" />
-    <link rel="stylesheet" href="css/styles.css">
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Uta Yataki Portfolio</title>
+<link rel="stylesheet" href="style.css">
+<link rel="preconnect" href="https://fonts.googleapis.com">
 </head>
-<body class="body">
-    <header class="header">
-        <nav class="nav">
-            <ul>
-                <li><a href="#profile">プロフィール</a></li>
-                <li><a href="#hobbies">趣味</a></li>
-            </ul>
-        </nav>
-        <h1>わたしの自己紹介サイト</h1>
-    </header>
-    <main>
-        <section id="profile">
-            <h2>プロフィール</h2>
-            <p>こんにちは、わたしは[あなたの名前]です。これはわたしの自己紹介サイトです。</p>
-        </section>
-        <section id="hobbies">
-            <h2>趣味</h2>
-            <ul>
-                <li>読書</li>
-                <li>旅行</li>
-                <li>プログラミング</li>
-            </ul>
-        </section>
-    </main>
-    <footer class="footer">
-        <p>&copy; 2024 わたしの自己紹介サイト</p>
-    </footer>
-    <script src="js/scripts.js"></script>
+<body>
+<nav>
+<div class="logo">UTA</div>
+<ul>
+<li><a href="#about">About</a></li>
+<li><a href="#skills">Skills</a></li>
+<li><a href="#works">Works</a></li>
+</ul>
+</nav>
+<header class="hero">
+<div class="hero-content">
+<h1>矢瀧 うた</h1>
+<p>White Hacker × AI Engineer × Student</p>
+<button id="welcomeBtn">Welcome</button>
+<p id="message"></p>
+</div>
+</header>
+<section id="about" class="section">
+<h2>About Me</h2>
+<p>京都でサイバーセキュリティとAI技術を学習中。
+    生成AIなど幅広い分野に興味があります。将来はセキュリティとAIを融合させたソリューション開発に携わることを目標としています。</p>
+</section>
+<section id="skills" class="section cards">
+<div class="card"><h3>Cyber Security</h3><p>ペネトレーションテストやセキュア設計の学習。</p></div>
+<div class="card"><h3>AI</h3><p>生成AI・機械学習の活用と研究。</p></div>
+<div class="card"><h3>Programming</h3><p>Python、JavaScript、Web開発。</p></div>
+</section>
+<section id="works" class="section">
+<h2>Sample Projects</h2>
+<div class="project">🔐 セキュリティ監査ダッシュボード</div>
+<div class="project">🤖 AIチャットボット開発</div>
+<div class="project">🌐 個人ポートフォリオサイト</div>
+</section>
+<footer>
+<p>© 2026 Uta Yataki Portfolio</p>
+</footer>
+<script src="script.js"></script>
 </body>
 </html>
-

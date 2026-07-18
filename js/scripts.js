@@ -1,4 +1,1 @@
-window.addEventListener('DOMContentLoaded', () => {
-    alert('自己紹介サイトへようこそ！');
-    console.log('自己紹介サイトへようこそ！');
-});
+document.getElementById('welcomeBtn').addEventListener('click',()=>{document.getElementById('message').textContent='訪問ありがとうございます。ごゆっくりご覧ください。';});
